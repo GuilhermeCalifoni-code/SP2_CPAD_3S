@@ -1,4 +1,6 @@
-# 🛣️ Challenge CCR Motiva: Zeladoria Digital & Monitoramento de Vegetação
+# Motiva Field — Product Discovery & Requirements
+
+> Academic design documentation. The implemented final project is available in the [main repository](https://github.com/GuilhermeCalifoni-code/motiva-field).
 
 ## 👥 Integrantes do Grupo (São Paulo, SP - 2026)
 * **Enzo Ribeiro Domingues Piazentin** - RM: 564216
